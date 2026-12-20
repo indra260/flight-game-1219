@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second Watch — twin-stretcher air ambulance</title>
+<meta name="description" content="One night, nine atolls, fourteen patients, two stretchers. Pair pickups on a single sortie, land with the gate green, and outrun the squall front before dawn.">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #04090f;
+    display: flex; align-items: center; justify-content: center;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #wrap { width: min(100vw, calc(100vh * 16 / 9)); }
+  canvas {
+    display: block; width: 100%; height: auto;
+    border-radius: 6px;
+    box-shadow: 0 18px 60px rgba(0,0,0,0.65);
+    background: #06121f;
+  }
+  #hint {
+    color: #8fb4a6; text-align: center; font-size: 13px;
+    padding: 8px 4px 2px; letter-spacing: 0.02em;
+  }
+  #hint b { color: #e8f2ec; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">
+    <b>Second Watch</b> · Enter start · ←→ bank · ↑↓ speed · W/S altitude ·
+    1–9 course · T takeoff · L land · B drop · F bowser · R mixture ·
+    P autopilot · X time · M sound · Space pause
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
